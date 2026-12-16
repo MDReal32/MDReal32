@@ -6,7 +6,7 @@
 
 </div>
 
-Software engineer with 8+ years of experience building production web platforms in TypeScript, React and NestJS, currently focused on frontend. Work spans national-scale government e-services to startup MVPs. Strong in API design, shared UI and SDK-style client patterns, and developer tooling. Currently CTO of Libramigo, a microservices book platform, and author of several open-source TypeScript libraries on npm (NestBridge, mcpkit, nestjs-bots). Comfortable across the stack, including Docker, Kubernetes and CI/CD. Based in Baku and open to relocating to Japan.
+Software engineer focused on frontend, with 8+ years of turning product ideas into reliable web applications that people use every day. At Cybernet, I help build national-scale government e-services for citizens, where stability, speed and accessibility matter. As co-founder and CTO of Libramigo, I lead the technology behind a book platform that was accepted into Microsoft for Startups. I work closely with product, design and backend teams to ship features that are easy to use and easy to maintain, and I publish reusable tools as open-source libraries. Based in Baku, Azerbaijan.
 
 ---
 
